@@ -4,7 +4,7 @@ import '@aws-amplify/ui-react/styles.css';
 import { Amplify } from 'aws-amplify';
 import { fetchAuthSession } from 'aws-amplify/auth';
 import { useEffect, useState } from 'react';
-import outputs from '../amplify_outputs.json';
+import outputs from '../../../amplify_outputs.json';
 
 Amplify.configure(outputs)
 
